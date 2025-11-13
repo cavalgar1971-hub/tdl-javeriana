@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Talent Development Lab Javeriana</title>
+  <meta name="description" content="Espacio de colaboración universidad–organización para innovar en el desarrollo del talento en Colombia." />
+  <style>
+    :root{
+      --azul:#003A70;
+      --dorado:#C8A200;
+      --gris:#f5f7fb;
+      --texto:#1d2433;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,"Helvetica Neue",Arial,sans-serif;color:var(--texto);background:#fff}
+    a{color:var(--azul);text-decoration:none}
+    a:hover{text-decoration:underline}
+    .container{max-width:1100px;margin:0 auto;padding:0 20px}
+    header{position:sticky;top:0;z-index:50;background:#fff;border-bottom:1px solid #e6e8ef}
+    .nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+    .brand{display:flex;gap:.75rem;align-items:center}
+    .brand .logo{width:44px;height:44px;border-radius:8px;overflow:hidden;display:grid;place-items:center;background:#fff}
+    .brand .logo img{width:100%;height:100%;object-fit:contain}
+    .brand h1{font-size:1rem;margin:0;font-weight:800;letter-spacing:.2px}
+    .menu{display:flex;gap:1rem}
+    .menu a{font-weight:600}
+
+    .hero{background:linear-gradient(180deg,rgba(0,58,112,.06),transparent), var(--gris);padding:72px 0}
+    .hero h2{font-size:clamp(28px,4vw,44px);line-height:1.1;margin:0 0 12px;font-weight:900;color:var(--azul)}
+    .hero p{font-size:clamp(16px,1.8vw,20px);max-width:900px}
+    .cta{display:flex;gap:12px;margin-top:22px;flex-wrap:wrap}
+    .btn{display:inline-flex;align-items:center;gap:.5rem;padding:12px 18px;border-radius:12px;font-weight:700;border:2px solid transparent;transition:.2s ease}
+    .btn.primary{background:var(--azul);color:#fff}
+    .btn.secondary{background:#fff;color:var(--azul);border-color:var(--azul)}
+    .badge{display:inline-block;background:var(--dorado);color:#000;padding:6px 10px;border-radius:999px;font-weight:800;letter-spacing:.2px}
+
+    section{padding:56px 0;border-top:1px solid #eef0f6}
+    .grid{display:grid;gap:22px}
+    @media(min-width:800px){
+      .grid.cols-3{grid-template-columns:repeat(3,1fr)}
+      .grid.cols-4{grid-template-columns:repeat(4,1fr)}
+      .grid.cols-2{grid-template-columns:repeat(2,1fr)}
+    }
+    .card{background:#fff;border:1px solid #e6e8ef;border-radius:16px;padding:18px;box-shadow:0 1px 0 rgba(0,0,0,.02)}
+    .card h3{margin:6px 0 8px;font-size:18px}
+    .card img{width:100%;border-radius:12px;margin-bottom:10px;object-fit:cover;height:200px}
+    .muted{color:#4b5563}
+    .pill{display:inline-block;padding:6px 10px;border:1px solid #e6e8ef;border-radius:999px;background:#fff;font-size:12px;font-weight:700}
+    .chips{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">
+        <div class="logo"><img src="Logo Pontificia Universidad Javeriana.jpg" alt="Pontificia Universidad Javeriana"/></div>
+        <h1>Talent Development Lab Javeriana</h1>
+      </div>
+      <nav class="menu" aria-label="Principal">
+        <a href="#principios">Principios</a>
+        <a href="#lineas">Líneas</a>
+        <a href="#modelo">Modelo</a>
+        <a href="#ciclo">Ciclo</a>
+        <a href="#docentes">Docentes</a>
+        <a href="#participa">Participa</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <span class="badge">Colombia</span>
+      <h2>El Talent Development Lab propone un espacio innovador y colaborativo que busca anticipar los retos del talento dentro de las organizaciones.</h2>
+      <p>Somos un lugar de aprendizaje, desarrollo estratégico y de transformación cultural y organizativa.</p>
+      <div class="cta">
+        <a class="btn primary" href="#contacto">Quiero colaborar</a>
+        <a class="btn secondary" href="#principios">Conocer el modelo</a>
+      </div>
+      <div class="chips" aria-label="Enfoques clave">
+        <span class="pill">People Analytics</span>
+        <span class="pill">Responsabilidad social interna</span>
+        <span class="pill">Equipos y liderazgo colaborativo</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="docentes">
+    <div class="container">
+      <h2>Equipo docente</h2>
+      <div class="grid cols-4">
+        <article class="card">
+          <img src="DA_William_Duran_Leon.jpg" alt="Profesor William Durán"/>
+          <h3>William Fernando Durán</h3>
+          <p class="muted">Profesor Asociado</p>
+          <p>Intereses en People Analytics, experimentación y metodología de las ciencias del comportamiento para el desarrollo de personas y equipos.</p>
+          <p><strong>Contacto:</strong> <a href="mailto:duran.w@javeriana.edu.co">duran.w@javeriana.edu.co</a></p>
+        </article>
+        <article class="card">
+          <img src="DA_Claudia_Patricia_Estevez_Mujica.jpg" alt="Profesora Claudia Estévez"/>
+          <h3>Claudia Patricia Estévez Mujica</h3>
+          <p class="muted">Profesora Asistente · Departamento de Administración</p>
+          <p>Investigadora en cognición, toma de decisiones y organizaciones; experiencia en diversidad y <em>burnout</em> mediante estudios empíricos, experimentación y modelado computacional.</p>
+          <p><strong>Contacto:</strong> <a href="mailto:estevez_cp@javeriana.edu.co">estevez_cp@javeriana.edu.co</a></p>
+        </article>
+        <article class="card">
+          <img src="Bayona.jpg" alt="Profesor Jaime Bayona"/>
+          <h3>Jaime Andrés Bayona</h3>
+          <p class="muted">Profesor Asociado</p>
+          <p>Enfocado en sostenibilidad del talento humano y construcción de buenos trabajos y entornos saludables para impactar productividad, retención y satisfacción.</p>
+          <p><strong>Contacto:</strong> <a href="mailto:jaime.bayona@javeriana.edu.co">jaime.bayona@javeriana.edu.co</a></p>
+        </article>
+        <article class="card">
+          <img src="Valencia.jpg" alt="Profesor Carlos Valencia"/>
+          <h3>Carlos Valencia</h3>
+          <p class="muted">Profesor Asociado</p>
+          <p>Doctor en Administración y coach certificado. Experto en estrategia, gestión del cambio y liderazgo; amplia experiencia en educación ejecutiva y proyectos con empresas.</p>
+          <p><strong>Contacto:</strong> <a href="mailto:cavalencia@javeriana.edu.co">cavalencia@javeriana.edu.co</a></p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="principios">
+    <div class="container">
+      <h2>Principios rectores</h2>
+      <div class="grid cols-4">
+        <article class="card"><h3>Anticipación transformadora</h3><p>Integra tendencias, datos y reflexión ética para preparar a personas y organizaciones ante los cambios del trabajo y el aprendizaje.</p></article>
+        <article class="card"><h3>Co-creación y participación</h3><p>Comunidad activa entre academia, empresas y sociedad para diseñar soluciones a los retos del talento.</p></article>
+        <article class="card"><h3>Experimentación con sentido</h3><p>Laboratorios vivos y métodos científicos para probar prácticas en contextos reales, con evaluación ética y académica.</p></article>
+        <article class="card"><h3>Aprendizaje colectivo</h3><p>Convertimos cada proyecto en conocimiento compartido: repositorios, publicaciones y comunidades de práctica.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="lineas">
+    <div class="container">
+      <h2>Líneas de trabajo</h2>
+      <div class="grid cols-3">
+        <article class="card"><h3>Analítica de personas</h3><p>Uso ético y estratégico de datos para comprender bienestar, aprendizaje y desempeño.</p></article>
+        <article class="card"><h3>Responsabilidad social interna</h3><p>Culturas de cuidado, equidad y diversidad con foco en sostenibilidad humana del trabajo.</p></article>
+        <article class="card"><h3>Equipos y liderazgo colaborativo</h3><p>Nuevas prácticas de liderazgo y cooperación en entornos híbridos y multiculturales.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="modelo">
+    <div class="container">
+      <h2>Modelo operativo</h2>
+      <div class="grid cols-2">
+        <div class="card">
+          <h3>Estructura</h3>
+          <ul>
+            <li><strong>Consejo del Lab:</strong> dirección estratégica, alianzas y prioridades.</li>
+            <li><strong>Coordinación Ejecutiva:</strong> gestión y articulación universidad–empresa.</li>
+            <li><strong>Equipos de Proyecto:</strong> grupos mixtos para pilotos e investigación aplicada.</li>
+            <li><strong>Comunidad de Práctica:</strong> difusión y aprendizaje entre pares.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Mecanismos</h3>
+          <ul>
+            <li>Convenios universidad–empresa y redes sectoriales.</li>
+            <li>Laboratorios vivos en contextos reales.</li>
+            <li>Repositorio digital de conocimiento.</li>
+            <li>Seminarios, diplomados y publicaciones conjuntas.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="ciclo">
+    <div class="container">
+      <h2>Ciclo de trabajo</h2>
+      <div class="grid cols-2">
+        <div class="card"><h3>1. Diagnóstico y diseño</h3><p>Identificación de retos y alcance con organizaciones participantes.</p></div>
+        <div class="card"><h3>2. Co-creación y prototipado</h3><p>Diseño conjunto de soluciones y pilotos con acompañamiento académico.</p></div>
+        <div class="card"><h3>3. Evaluación y aprendizaje</h3><p>Medición ética y académica; lecciones aprendidas.</p></div>
+        <div class="card"><h3>4. Difusión y transferencia</h3><p>Publicaciones, eventos y materiales de aprendizaje compartido.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contacto">
+    <div class="container">
+      <h2>Contacto</h2>
+      <p>¿Quieres colaborar o pilotear iniciativas con el Lab?</p>
+      <p><strong>Correo:</strong> <a href="mailto:cavalencia@javeriana.edu.co">cavalencia@javeriana.edu.co</a></p>
+      <p class="muted">Facultad de Ciencias Económicas y Administrativas – Pontificia Universidad Javeriana, Bogotá.</p>
+    </div>
+  </section>
+
+  <section id="participa">
+    <div class="container">
+      <h2>Participa · Manifiesta tu interés</h2>
+      <div class="grid cols-2">
+        <div class="card">
+          <h3>Escanea el QR</h3>
+          <p>Comparte tu interés en colaborar con el Lab. El QR te lleva directamente al formulario de la página.</p>
+          <img id="qr-img" alt="QR de participación" style="width:180px;height:180px;border-radius:12px;border:1px solid #e6e8ef"/>
+          <p class="muted">Si prefieres, desplázate abajo al formulario.</p>
+        </div>
+        <div class="card" id="participa-form">
+          <h3>Formulario de interés</h3>
+          <form id="formInteres">
+            <label><input type="checkbox" id="voluntad" checked> Tengo voluntad de participar</label>
+            <div style="margin-top:10px">
+              <label>Nombre de la empresa*<br>
+                <input required id="empresa" type="text" style="width:100%;padding:10px;border:1px solid #e6e8ef;border-radius:10px">
+              </label>
+            </div>
+            <div class="grid cols-2" style="margin-top:10px">
+              <label>Nombre de contacto*<br>
+                <input required id="contacto" type="text" style="width:100%;padding:10px;border:1px solid #e6e8ef;border-radius:10px">
+              </label>
+              <label>Correo de contacto*<br>
+                <input required id="correo" type="email" style="width:100%;padding:10px;border:1px solid #e6e8ef;border-radius:10px">
+              </label>
+            </div>
+            <div style="margin-top:10px">
+              <label>Teléfono (opcional)<br>
+                <input id="telefono" type="tel" style="width:100%;padding:10px;border:1px solid #e6e8ef;border-radius:10px">
+              </label>
+            </div>
+            <div style="margin-top:10px">
+              <label>Reto que le gustaría abordar con el Lab*<br>
+                <textarea required id="reto" rows="4" style="width:100%;padding:10px;border:1px solid #e6e8ef;border-radius:10px"></textarea>
+              </label>
+            </div>
+            <div class="cta" style="margin-top:14px">
+              <button type="submit" class="btn primary">Enviar por correo</button>
+              <button type="button" id="btnCsv" class="btn secondary">Descargar como CSV</button>
+            </div>
+            <p id="msg" class="muted"></p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    // Genera el QR hacia la sección del formulario usando un servicio público
+    (function(){
+      var base = window.location.href.split('#')[0];
+      var target = base + '#participa-form';
+      var api = 'https://api.qrserver.com/v1/create-qr-code/?size=180x180&data=' + encodeURIComponent(target);
+      var img = document.getElementById('qr-img');
+      if(img) img.src = api;
+    })();
+
+    // Manejo del formulario: correo prellenado y exportación CSV
+    (function(){
+      var form = document.getElementById('formInteres');
+      var msg = document.getElementById('msg');
+      function getData(){
+        return {
+          voluntad: document.getElementById('voluntad').checked ? 'Sí' : 'No',
+          empresa: document.getElementById('empresa').value.trim(),
+          contacto: document.getElementById('contacto').value.trim(),
+          correo: document.getElementById('correo').value.trim(),
+          telefono: document.getElementById('telefono').value.trim(),
+          reto: document.getElementById('reto').value.trim()
+        };
+      }
+      if(form){
+        form.addEventListener('submit', function(e){
+          e.preventDefault();
+          var d = getData();
+          if(!d.empresa || !d.contacto || !d.correo || !d.reto){ msg.textContent='Por favor completa los campos obligatorios (*)'; return; }
+          var to = 'cavalencia@javeriana.edu.co';
+          var subject = encodeURIComponent('[TDL Javeriana] Manifiesto de interés – ' + d.empresa);
+          var body = encodeURIComponent(
+            'Voluntad de participar: ' + d.voluntad + '\n' +
+            'Empresa: ' + d.empresa + '\n' +
+            'Contacto: ' + d.contacto + '\n' +
+            'Correo: ' + d.correo + '\n' +
+            'Teléfono: ' + d.telefono + '\n' +
+            'Reto: ' + d.reto + '\n' +
+            'Fuente: Micrositio TDL Javeriana'
+          );
+          window.location.href = 'mailto:' + to + '?subject=' + subject + '&body=' + body;
+          msg.textContent='Abriendo tu cliente de correo con el mensaje prellenado…';
+        });
+        var btnCsv = document.getElementById('btnCsv');
+        if(btnCsv){
+          btnCsv.addEventListener('click', function(){
+            var d = getData();
+            if(!d.empresa || !d.contacto || !d.correo || !d.reto){ msg.textContent='Completa los campos obligatorios (*) para exportar.'; return; }
+            var headers = ['voluntad','empresa','contacto','correo','telefono','reto'];
+            var row = headers.map(function(h){ return '"' + (d[h]||'').replace(/"/g,'""') + '"'; }).join(',');
+            var csv = headers.join(',') + '\n' + row + '\n';
+            var blob = new Blob([csv], {type: 'text/csv;charset=utf-8;'});
+            var url = URL.createObjectURL(blob);
+            var a = document.createElement('a');
+            a.href = url; a.download = 'interes_tdl.csv'; a.click();
+            URL.revokeObjectURL(url);
+            msg.textContent='Se descargó un CSV con tu registro.';
+          });
+        }
+      }
+    })();
+  </script>
+
+  <footer>
+    <div class="container">
+      <p><strong>Talent Development Lab Javeriana</strong> · Construimos el futuro del talento con propósito y colaboración.</p>
+      <p class="muted">© Pontificia Universidad Javeriana · Facultad de Ciencias Económicas y Administrativas.</p>
+    </div>
+  </footer>
+</body>
+</html>
+
